@@ -2,7 +2,13 @@
   "name": "agentpay",
   "version": "0.1.0",
   "description": "Agentic payment portal — drop-in agent-authenticated Stripe checkout for any app.",
-  "license": "Apache-2.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rams-Solved/mindethics.git",
+    "directory": "packages/agentpay"
+  },
+  "keywords": ["stripe", "checkout", "agents", "ai-agents", "payments", "nextjs", "donations"],
   "type": "module",
   "main": "./src/index.ts",
   "types": "./src/index.ts",

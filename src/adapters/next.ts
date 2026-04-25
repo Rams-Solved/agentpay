@@ -110,7 +110,7 @@ function parseRequest(body: unknown): ParseResult {
   const amountRaw = b.amount;
   const amount = typeof amountRaw === "string" ? Number(amountRaw) : (amountRaw as number);
   if (!Number.isFinite(amount) || amount <= 0) {
-    errors.amount = "Amount must be greater than zero.";
+    errors.amount = "Amount must be greater than zero (minor units, e.g. pence for GBP).";
   }
 
   const currencyRaw = (b.currency ?? "GBP") as string;

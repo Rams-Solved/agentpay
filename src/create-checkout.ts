@@ -14,7 +14,7 @@ export async function createAgentCheckout(
   }
 
   const currency = input.currency ?? config.defaultCurrency ?? "GBP";
-  const amountMinorUnits = Math.round(input.amount * 100);
+  const amountMinorUnits = Math.round(input.amount);
   const metadata = input.metadata ?? {};
 
   const session = await config.storage.createCheckoutSession({

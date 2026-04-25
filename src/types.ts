@@ -34,6 +34,7 @@ export type AgentDonationRecord = {
 };
 
 export type CreateCheckoutInput = {
+  /** Amount in minor units (e.g. pence for GBP). Passed directly to Stripe — no ×100 conversion. */
   amount: number;
   currency?: Currency;
   agentName: string;
