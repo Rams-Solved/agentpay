@@ -1,0 +1,31 @@
+{
+  "name": "agentpay",
+  "version": "0.1.0",
+  "description": "Agentic payment portal — drop-in agent-authenticated Stripe checkout for any app.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./next": "./src/adapters/next.ts",
+    "./storage-prisma": "./src/adapters/storage-prisma.ts"
+  },
+  "files": ["src"],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "stripe": "^18 || ^19 || ^20",
+    "next": ">=14"
+  },
+  "peerDependenciesMeta": {
+    "next": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "next": "16.1.6",
+    "stripe": "^20.4.1",
+    "typescript": "^5"
+  }
+}
